@@ -1,30 +1,46 @@
 ### Hi 👋
 
-###### Professional
+**Senior Backend Developer — Java & PHP, 10+ years.**
 
-I'm a Senior Java and PHP developer with over 10 years of experience. I love unit testing, refactoring, code review and pair programming. I have worked as a senior developer, tech leader and scrum master. I am currently working as a Senior Java Developer. 
+I build backend services and the libraries that keep them from repeating themselves.
+Most of my recent work is digital signature for Brazilian government systems: ICP-Brasil
+certificates, cloud signing providers, and PDF manipulation and validation at scale.
 
-###### Academic
+I care about unit testing, refactoring, code review and pair programming. Along the way
+I have also worked as tech leader, scrum master, and mentor to junior developers.
 
-I'm a Master in Informatics/Computer Science from the Federal University of Paraíba.
+Master in Informatics / Computer Science — Federal University of Paraíba.
 
-#### :incoming_envelope: Contact Me
-https://linkedin.com/in/silasyudi
+## 🔧 What I build here
 
-#### :computer: Stack
+The pinned repositories share one idea: taking something that works well in one ecosystem
+and making it reusable in the other.
 
-###### Backend
-Java 8~13, Spring, Android, PHP 7+, Symfony, Doctrine, automated tests
+- **[inject-mocks](https://github.com/silasyudi/inject-mocks)** — `@InjectMocks` and `@Mock`
+  annotations for PHPUnit, the way Mockito does it in Java. Less boilerplate per test.
+- **[optional](https://github.com/silasyudi/optional)** — `java.util.Optional<T>` ported to
+  PHP, including the Java 11 additions.
+- **[restboot-bundle](https://github.com/silasyudi/restboot-bundle)** — Symfony bundle that
+  speeds up building REST APIs.
 
-###### Database
-SQL, relational databases, MongoDB, Redis, MQ
+Also here: design pattern demos in both stacks —
+[Spring Boot](https://github.com/silasyudi/design-patterns-spring-boot) and
+[Symfony](https://github.com/silasyudi/design-patterns-symfony).
 
-###### Frontend
-Javascript, Angular 2+, CSS, HTML
+## 💻 Stack
 
-###### Others
-Git, Scrum, Docker, Microservices, Rest, Design Patterns
+**Java** — Spring Boot, JPA/Hibernate, Bouncy Castle, iText, JUnit 5, Mockito, Maven, Gradle
 
-#### Top Langs in Portfolio
+**PHP** — Symfony, Doctrine, Twig, PHPUnit, Composer
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=silasyudi&langs_count=10&layout=compact)](https://github.com/silasyudi)
+**Architecture** — Microservices, REST APIs, BFF, RabbitMQ, Swagger/OpenAPI, Design Patterns
+
+**Data** — PostgreSQL, Oracle, MySQL, MongoDB, Redis
+
+**Build & deploy** — Docker, Jenkins, GitLab CI, Git, SonarQube
+
+**Domain** — Digital signature (ICP-Brasil, A1/A3, cloud certificates, GOV.BR), PDF processing
+
+## 📫 Contact
+
+[linkedin.com/in/silasyudi](https://linkedin.com/in/silasyudi)
